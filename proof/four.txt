@@ -1,0 +1,4 @@
+RXaA step 4 boat 1 locks 2 2 pool 1 phase 0 power 1 trips 0 live remaining no solution
+RXTT step 4 boat 1 locks 2 2 pool 1 phase 0 power 2 trips 0 live remaining 6
+RXTTRaaBBR step 10 boat 3 locks 0 4 pool 1 phase 0 power 0 trips 1 won remaining 0
+RXTTRaaBB step 9 boat 2 locks 0 4 pool 1 phase 0 power 0 trips 0 live remaining 1

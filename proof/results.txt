@@ -1,0 +1,17 @@
+PASS R1 chart and initial state
+PASS R2 water, power, gravity and odd remainder
+PASS R3 passage uses pre-step phase, refusal consumes no time
+PASS R4 return trip, late reserve, exact limit and loss
+PASS R5 undo and reset restore clock, cargo and history
+PASS R6 same water and clock, different remaining energy
+  route 1 RRBBR 5 turns, reserve 0 power 0
+  route 2 LbbLaL 6 turns, reserve 4 power 1
+  route 3 RAARaaBR 8 turns, reserve 1 power 1
+  route 4 RXRaaBBR 8 turns, reserve 1 power 0
+  route 5 RAXRaBRLbbLaL 13 turns, reserve 3 power 0
+  route 6 aBBBLXLaaaL 11 turns, reserve 3 power 1
+  route 7 aaRXRaaBBRLXLaaL 16 turns, reserve 4 power 1
+  route 8 aBBLXTLaaLRXTRaBBBRLXLaaL 25 turns, reserve 4 power 0
+PASS R7 plan quality and replay on 8 crossings
+PASS R8 current-state hint including undo and post-landing work
+8/8 groups passed
